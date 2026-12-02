@@ -23,20 +23,6 @@ void absolute_diff() {
     (void)diff;
 }
 
-void count_multiples() {
-    int count = 0;
-    for (int i = 1; i <= 100; ++i) {
-        if (i % 7 == 0) count += 1;
-    }
-    (void)count;
-}
-
-void cube_value() {
-    int x = 7;
-    int cube = x * x * x;
-    (void)cube;
-}
-
 void gcd_triple() {
     int a = 24, b = 36, c = 60;
     int g = a;
@@ -102,15 +88,14 @@ void collect_triples() {
 }
 
 extern "C" int noble_ember();
-extern "C" void silver_orbit();
-extern "C" void verdant_orbit();
+extern "C" void golden_kite();
+extern "C" void swift_orbit();
+extern "C" void placid_marble();
 
 int main() {
     swap_values();
     balanced_sum();
     absolute_diff();
-    count_multiples();
-    cube_value();
     gcd_triple();
     sum_squares();
     fibonacci_sum();
@@ -119,7 +104,8 @@ int main() {
     merge_text();
     vector_reverse();
     collect_triples();
-    silver_orbit();
-    verdant_orbit();
+    golden_kite();
+    swift_orbit();
+    placid_marble();
     return noble_ember();
 }
