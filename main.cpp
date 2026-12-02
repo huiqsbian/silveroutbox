@@ -23,15 +23,31 @@ void absolute_diff() {
     (void)diff;
 }
 
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
+void cube_value() {
+    int x = 7;
+    int cube = x * x * x;
+    (void)cube;
+}
+
 extern "C" int noble_ember();
-extern "C" void gentle_quartz();
-extern "C" void serene_ripple();
+extern "C" void misty_willow();
+extern "C" void lucid_bridge();
 
 int main() {
     swap_values();
     balanced_sum();
     absolute_diff();
-    gentle_quartz();
-    serene_ripple();
+    count_multiples();
+    cube_value();
+    misty_willow();
+    lucid_bridge();
     return noble_ember();
 }
