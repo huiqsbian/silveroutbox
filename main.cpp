@@ -37,9 +37,24 @@ void cube_value() {
     (void)cube;
 }
 
+void gcd_triple() {
+    int a = 24, b = 36, c = 60;
+    int g = a;
+    for (int d = g; d >= 1; --d) {
+        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
+    }
+    (void)g;
+}
+
+void sum_squares() {
+    int acc = 0;
+    for (int i = -5; i <= 5; ++i) acc += i * i;
+    (void)acc;
+}
+
 extern "C" int noble_ember();
-extern "C" void misty_willow();
-extern "C" void lucid_bridge();
+extern "C" void golden_harbor();
+extern "C" void still_vale();
 
 int main() {
     swap_values();
@@ -47,7 +62,9 @@ int main() {
     absolute_diff();
     count_multiples();
     cube_value();
-    misty_willow();
-    lucid_bridge();
+    gcd_triple();
+    sum_squares();
+    golden_harbor();
+    still_vale();
     return noble_ember();
 }
