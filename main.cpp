@@ -83,9 +83,27 @@ void merge_text() {
     (void)joined;
 }
 
+void vector_reverse() {
+    std::vector<int> values;
+    values.push_back(1);
+    values.push_back(2);
+    values.push_back(3);
+    std::vector<int> rev;
+    for (std::size_t i = values.size(); i > 0; --i) rev.push_back(values[i - 1]);
+    (void)rev;
+}
+
+void collect_triples() {
+    std::vector<int> values;
+    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
+    int total = 0;
+    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
+    (void)total;
+}
+
 extern "C" int noble_ember();
-extern "C" void mellow_quartz();
-extern "C" void cobalt_ember();
+extern "C" void silver_orbit();
+extern "C" void verdant_orbit();
 
 int main() {
     swap_values();
@@ -99,7 +117,9 @@ int main() {
     double_value();
     max_of_two();
     merge_text();
-    mellow_quartz();
-    cobalt_ember();
+    vector_reverse();
+    collect_triples();
+    silver_orbit();
+    verdant_orbit();
     return noble_ember();
 }
