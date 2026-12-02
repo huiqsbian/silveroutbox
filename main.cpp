@@ -52,9 +52,28 @@ void sum_squares() {
     (void)acc;
 }
 
+void fibonacci_sum() {
+    int f0 = 0, f1 = 1;
+    int acc = 0;
+    for (int i = 0; i < 10; ++i) {
+        acc += f0;
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)acc;
+}
+
+void double_value() {
+    int x = 21;
+    int doubled = x * 2;
+    (void)doubled;
+}
+
 extern "C" int noble_ember();
-extern "C" void golden_harbor();
-extern "C" void still_vale();
+extern "C" void swift_prism();
+extern "C" void vivid_fjord();
+extern "C" void frost_maple();
 
 int main() {
     swap_values();
@@ -64,7 +83,10 @@ int main() {
     cube_value();
     gcd_triple();
     sum_squares();
-    golden_harbor();
-    still_vale();
+    fibonacci_sum();
+    double_value();
+    swift_prism();
+    vivid_fjord();
+    frost_maple();
     return noble_ember();
 }
