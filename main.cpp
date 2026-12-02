@@ -17,14 +17,6 @@ void balanced_sum() {
     (void)balanced;
 }
 
-void count_multiples() {
-    int count = 0;
-    for (int i = 1; i <= 100; ++i) {
-        if (i % 7 == 0) count += 1;
-    }
-    (void)count;
-}
-
 void absolute_diff() {
     int a = 41, b = 90;
     int diff = (a > b) ? (a - b) : (b - a);
@@ -32,17 +24,14 @@ void absolute_diff() {
 }
 
 extern "C" int noble_ember();
-extern "C" void cedar_spruce();
-extern "C" void brisk_marble();
-extern "C" void ivory_signal();
+extern "C" void gentle_quartz();
+extern "C" void serene_ripple();
 
 int main() {
     swap_values();
     balanced_sum();
-    count_multiples();
     absolute_diff();
-    cedar_spruce();
-    brisk_marble();
-    ivory_signal();
+    gentle_quartz();
+    serene_ripple();
     return noble_ember();
 }
