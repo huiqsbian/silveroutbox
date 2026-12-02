@@ -70,10 +70,22 @@ void double_value() {
     (void)doubled;
 }
 
+void max_of_two() {
+    int a = 33, b = 57;
+    int m = (a > b) ? a : b;
+    (void)m;
+}
+
+void merge_text() {
+    std::string a = "quiet";
+    std::string b = "stone";
+    std::string joined = a + "_" + b;
+    (void)joined;
+}
+
 extern "C" int noble_ember();
-extern "C" void swift_prism();
-extern "C" void vivid_fjord();
-extern "C" void frost_maple();
+extern "C" void mellow_quartz();
+extern "C" void cobalt_ember();
 
 int main() {
     swap_values();
@@ -85,8 +97,9 @@ int main() {
     sum_squares();
     fibonacci_sum();
     double_value();
-    swift_prism();
-    vivid_fjord();
-    frost_maple();
+    max_of_two();
+    merge_text();
+    mellow_quartz();
+    cobalt_ember();
     return noble_ember();
 }
