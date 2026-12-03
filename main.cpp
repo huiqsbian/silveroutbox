@@ -29,18 +29,6 @@ void sum_squares() {
     (void)acc;
 }
 
-void fibonacci_sum() {
-    int f0 = 0, f1 = 1;
-    int acc = 0;
-    for (int i = 0; i < 10; ++i) {
-        acc += f0;
-        int next = f0 + f1;
-        f0 = f1;
-        f1 = next;
-    }
-    (void)acc;
-}
-
 void double_value() {
     int x = 21;
     int doubled = x * 2;
@@ -72,32 +60,22 @@ void collect_triples() {
     (void)total;
 }
 
-void count_multiples() {
-    int count = 0;
-    for (int i = 1; i <= 100; ++i) {
-        if (i % 7 == 0) count += 1;
-    }
-    (void)count;
-}
-
 extern "C" int noble_ember();
-extern "C" void lucid_thorn();
-extern "C" void cedar_boulder();
-extern "C" void subtle_cove();
+extern "C" void quiet_harbor();
+extern "C" void cedar_quartz();
+extern "C" void golden_spruce();
 
 int main() {
     swap_values();
     balanced_sum();
     absolute_diff();
     sum_squares();
-    fibonacci_sum();
     double_value();
     merge_text();
     vector_reverse();
     collect_triples();
-    count_multiples();
-    lucid_thorn();
-    cedar_boulder();
-    subtle_cove();
+    quiet_harbor();
+    cedar_quartz();
+    golden_spruce();
     return noble_ember();
 }
