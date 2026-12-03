@@ -72,11 +72,23 @@ void collect_triples() {
     (void)total;
 }
 
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
+void cube_value() {
+    int x = 7;
+    int cube = x * x * x;
+    (void)cube;
+}
+
 extern "C" int noble_ember();
-extern "C" void prime_harbor();
-extern "C" void brisk_thorn();
-extern "C" void cedar_fjord();
-extern "C" void quiet_thorn();
+extern "C" void misty_fjord();
+extern "C" void bright_vale();
 
 int main() {
     swap_values();
@@ -88,9 +100,9 @@ int main() {
     merge_text();
     vector_reverse();
     collect_triples();
-    prime_harbor();
-    brisk_thorn();
-    cedar_fjord();
-    quiet_thorn();
+    count_multiples();
+    cube_value();
+    misty_fjord();
+    bright_vale();
     return noble_ember();
 }
