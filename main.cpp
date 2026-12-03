@@ -23,15 +23,6 @@ void absolute_diff() {
     (void)diff;
 }
 
-void gcd_triple() {
-    int a = 24, b = 36, c = 60;
-    int g = a;
-    for (int d = g; d >= 1; --d) {
-        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
-    }
-    (void)g;
-}
-
 void sum_squares() {
     int acc = 0;
     for (int i = -5; i <= 5; ++i) acc += i * i;
@@ -54,12 +45,6 @@ void double_value() {
     int x = 21;
     int doubled = x * 2;
     (void)doubled;
-}
-
-void max_of_two() {
-    int a = 33, b = 57;
-    int m = (a > b) ? a : b;
-    (void)m;
 }
 
 void merge_text() {
@@ -88,24 +73,24 @@ void collect_triples() {
 }
 
 extern "C" int noble_ember();
-extern "C" void golden_kite();
-extern "C" void swift_orbit();
-extern "C" void placid_marble();
+extern "C" void prime_harbor();
+extern "C" void brisk_thorn();
+extern "C" void cedar_fjord();
+extern "C" void quiet_thorn();
 
 int main() {
     swap_values();
     balanced_sum();
     absolute_diff();
-    gcd_triple();
     sum_squares();
     fibonacci_sum();
     double_value();
-    max_of_two();
     merge_text();
     vector_reverse();
     collect_triples();
-    golden_kite();
-    swift_orbit();
-    placid_marble();
+    prime_harbor();
+    brisk_thorn();
+    cedar_fjord();
+    quiet_thorn();
     return noble_ember();
 }
