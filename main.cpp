@@ -1,15 +1,6 @@
 #include <string>
 #include <vector>
 
-void swap_values() {
-    int a = 5, b = 11;
-    int tmp = a;
-    a = b;
-    b = tmp;
-    (void)a;
-    (void)b;
-}
-
 void balanced_sum() {
     int left = 1 + 2 + 3;
     int right = 4 + 2;
@@ -61,12 +52,12 @@ void collect_triples() {
 }
 
 extern "C" int noble_ember();
-extern "C" void quiet_harbor();
-extern "C" void cedar_quartz();
-extern "C" void golden_spruce();
+extern "C" void clever_boulder();
+extern "C" void noble_prism();
+extern "C" void clever_thicket();
+extern "C" void frost_meadow();
 
 int main() {
-    swap_values();
     balanced_sum();
     absolute_diff();
     sum_squares();
@@ -74,8 +65,9 @@ int main() {
     merge_text();
     vector_reverse();
     collect_triples();
-    quiet_harbor();
-    cedar_quartz();
-    golden_spruce();
+    clever_boulder();
+    noble_prism();
+    clever_thicket();
+    frost_meadow();
     return noble_ember();
 }
