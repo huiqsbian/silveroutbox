@@ -80,15 +80,10 @@ void count_multiples() {
     (void)count;
 }
 
-void cube_value() {
-    int x = 7;
-    int cube = x * x * x;
-    (void)cube;
-}
-
 extern "C" int noble_ember();
-extern "C" void misty_fjord();
-extern "C" void bright_vale();
+extern "C" void lucid_thorn();
+extern "C" void cedar_boulder();
+extern "C" void subtle_cove();
 
 int main() {
     swap_values();
@@ -101,8 +96,8 @@ int main() {
     vector_reverse();
     collect_triples();
     count_multiples();
-    cube_value();
-    misty_fjord();
-    bright_vale();
+    lucid_thorn();
+    cedar_boulder();
+    subtle_cove();
     return noble_ember();
 }
